@@ -3,11 +3,15 @@ from gensim.parsing.preprocessing import STOPWORDS
 from gensim.corpora import Dictionary
 from gensim.models import TfidfModel
 from gensim.similarities import MatrixSimilarity
-from Model import query_model  # using local models
-from OpenAIModel import query_model_openai  # using openai model
-from Util import get_file_paths
+from Util import get_file_paths, safe_file_name
+import argparse
 import json
 import os
+
+parser = argparse.ArgumentParser(description='Match academic abstracts to legislative text and rate each match.')
+parser.add_argument('--model', choices=['local', 'openai'], default='local',
+                    help='which model writes the ratings (default: local)')
+args = parser.parse_args()
 
 
 #not needed
@@ -33,6 +37,12 @@ with open(path, 'r', encoding='utf-8') as file:
 if len(documents) == 0:
     print("No documents")
     exit()
+
+# import only the chosen model: importing Model loads (and may download) the local LLM
+if args.model == 'openai':
+    from OpenAIModel import query_model_openai as query_model
+else:
+    from Model import query_model
 
 # gensim preprocess => removes whitespace etc.
 processed_docs = [preprocess(doc) for doc in documents]
@@ -63,7 +73,7 @@ for obj in data:
 
         for index, legislative_text in enumerate(top_sims):
             document_number, score = legislative_text
-            response = query_model_openai(documents[document_number], query_document)
+            response = query_model(documents[document_number], query_document)
 
             #sim in %
             percentage_score = round(score * 100, 2)
@@ -75,7 +85,7 @@ for obj in data:
                 os.makedirs('Results')
 
             filepath = "./Results"
-            filename = f"{filepath}/{obj['title']}_{index}.txt"
+            filename = f"{filepath}/{safe_file_name(obj['title'])}_{index}.txt"
 
             # formatting to file
             text = "\n\n".join(

@@ -1,6 +1,6 @@
 import nltk
 
-nltk.download('punkt')
+nltk.download('punkt_tab', quiet=True)
 from gpt4all import GPT4All
 from nltk.tokenize import word_tokenize
 import logging
