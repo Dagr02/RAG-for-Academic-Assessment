@@ -70,27 +70,27 @@
     "text": "In this review we consider deuterium-tritium (D-T) fusion reactors based on four different plasma-confinement and heating approaches: the tokamak, the theta-pinch, the magnetic-mirror, and the laser-pellet system. We begin with a discussion of the dynamics of reacting plasmas and basic considerations of reactor power balance. The essential plasma physical aspects of each system are summarized, and the main characteristics of the corresponding conceptual power plants are described. In tokamak reactors the plasma densities are about \n10\n20\n \nm\n−\n3\n, and the \nβ\n values (ratio of plasma pressure to confining magnetic pressure) are approximately 5%. Plasma burning times are of the order of 100-1000 sec. Large superconducting dc magnets furnish the toroidal magnetic field, and 2-m thick blankets and shields prevent heat deposition in the superconductor. Radially diffusing plasma is diverted away from the first wall by means of null singularities in the poloidal (or transverse) component of the confining magnetic field. The toroidal theta-pinch reactor has a much smaller minor diameter and a much larger major diameter, and operates on a 10-sec cycle with 0.1-sec burning pulses. It utilizes shock heating from high-voltage sources and adabatic-compression heating powered by low-voltage, pulsed cryogenic magnetic or inertial energy stores, outside the reactor core. The plasma has a density of about \n10\n22\n \nm\n−\n3\n and \nβ\n values of nearly unity. In the power balance of the reactor, direct-conversion energy obtained by expansion of the burning high-\nβ\n plasma against the containing magnetic field is an important factor. No divertor is necessary since neutral-gas flow cools and replaces the \"spent\" plasma between pulses. The open-ended mirror reactor uses both thermal conversion of neutron energy and direct conversion of end-loss plasma energy to dc electrical power. A fraction of this direct-convertor power is then fed back to the ioninjection system to sustain the reaction and maintain the plasma. The average ion energy is 600 keV, plasma diameter 6 m, and the plasma beta 85%. The power levels of the three magnetic-confinement devices are in the 500-2000 MWe range, with the exception of the mirror reactor, for which the output is approximately 200 MWe. In Laser-Pellet reactors, frozen D-T pellets are ignited in a cavity which absorbs the electromagnetic, charged particle, and neutron energy from the fusion reaction. The confinement is \"inertial,\" since the fusion reaction occurs during the disassembly of the heated pellet. A pellet-cavity unit would produce about 200 MWt in pulses with a repetition rate of the order of 10 \nsec\n−\n1\n. Such units could be clustered to give power plants with outputs in the range of 1000 MWe."
   },
   {
-    "title": "True Negative-1",
+    "title": "True Positive-1",
     "ref": "generated",
     "text": "European technology firm, has been involved in the unauthorized export of advanced surveillance technology to a non-EU country with a record of human rights abuses. The technology, which can be used for both civilian and military applications, was exported without the required license, in direct violation of EU Regulation 2021/821 on dual-use items. This action has raised concerns about the potential use of this technology in suppressing dissent and violating privacy rights."
   },
   {
-    "title": "True Negative-2",
+    "title": "True Positive-2",
     "ref": "generated",
     "text": " a leading chemical supplier based in the European Union, has been found selling dual-use chemicals to various entities without conducting the necessary end-use verification checks. These chemicals, which have applications in both civilian industries and the manufacture of chemical weapons, were sold without adherence to the EU's dual-use regulation, specifically bypassing the stipulated end-use and end-user controls. This oversight has led to an international outcry and calls for stricter enforcement of export controls."
   },
   {
-    "title": "True Negative-3",
+    "title": "True Positive-3",
     "ref": "generated",
     "text": "Industries has been implicated in a scheme to circumvent the EU's catch-all controls for dual-use items. By misdeclaring the intended use of high-technology components capable of being used in the development of ballistic missiles, XYTech avoided the additional export controls required under EU Regulation 2021/821. This act of deception not only violates the regulation but also poses significant risks to international security and non-proliferation efforts."
   },
   {
-    "title": "True Negative-4",
+    "title": "True Positive-4",
     "ref": "generated",
     "text": "A recent operation uncovered a transshipment network operating within the EU, designed to illegally funnel dual-use technologies to countries under international sanctions. The network exploited loopholes in the EU's export control system, bypassing the stringent license requirements set out in Regulation 2021/821. By rerouting shipments through third countries, the perpetrators managed to supply sensitive technologies to sanctioned entities, undermining EU and global security measures."
   },
   {
-    "title": "True Negative-5",
+    "title": "True Positive-5",
     "ref": "generated",
     "text": "A European university's advanced research department failed to report the dual-use nature of its biotechnology research project, as mandated by EU Regulation 2021/821. The project, which has applications in both civilian healthcare and biological warfare, was conducted without the necessary oversight and without securing the appropriate export controls. This negligence highlights a critical gap in the regulation's implementation in the academic sector and poses a potential threat to biosecurity."
   }
