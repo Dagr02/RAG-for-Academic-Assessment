@@ -1,7 +1,11 @@
 import re
+import nltk
 from nltk.tokenize import word_tokenize
 from os import walk
 from pathlib import Path
+
+# data word_tokenize needs; skipped if already downloaded
+nltk.download('punkt_tab', quiet=True)
 
 files = []
 
@@ -93,6 +97,11 @@ def get_file_tokens(file_paths):
             path_and_tokens.append((file_path, len(word_tokenize(text))))
 
     return path_and_tokens
+
+
+# remove characters Windows doesn't allow in file names
+def safe_file_name(name):
+    return re.sub(r'[<>:"/\\|?*\x00-\x1f]', '', name)
 
 
 def simple_word_tokenize(text):

@@ -1,6 +1,10 @@
+import os
+
 from openai import OpenAI
 
-openai_key = ""
+openai_key = os.environ.get("OPENAI_API_KEY")
+if not openai_key:
+    raise SystemExit("Set the OPENAI_API_KEY environment variable to use the OpenAI model.")
 
 
 def query_model_openai(legislative_text, academic_abstract):

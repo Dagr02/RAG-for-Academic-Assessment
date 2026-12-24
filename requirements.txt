@@ -1,0 +1,6 @@
+beautifulsoup4==4.15.0
+html2text==2025.4.15
+gensim==4.4.0
+gpt4all==2.8.2
+nltk==3.10.4
+openai==3.76.1
